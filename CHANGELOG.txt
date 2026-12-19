@@ -1,0 +1,22 @@
+# Changelog – M0DUSek MUSIC
+
+All notable changes to this project are documented here.
+
+## [1.0.0] – 2026-12-19
+
+### Added
+- Initial public release.
+- Modern desktop interface.
+- Local music library management.
+- Music playback controls.
+- Playlist management.
+- Favorite songs.
+- Music metadata editing.
+- Audio device settings.
+- Microphone controls.
+- Audio routing support.
+
+### Release
+- Windows installer.
+- Standalone Windows application.
+
