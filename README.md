@@ -18,7 +18,7 @@ M0DUSek MUSIC is a desktop music player focused on a modern interface, convenien
 
 ## Download
 
-Get the latest version from the [GitHub Releases](https://github.com/YOUR-USERNAME/M0DUSek-MUSIC/releases) page.
+Get the latest version from the [GitHub Releases](https://github.com/MaxHraje/M0DUSek-MUSIC/releases) page.
 
 Download:
 `M0DUSek_MUSIC_Setup.exe`
